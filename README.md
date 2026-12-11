@@ -75,7 +75,3 @@ Task-1-Data-Cleaning-Preprocessing/
 ├── Data_Cleaning_Preprocessing.ipynb
 │
 └── README.md
-
-**Internship:** AI & ML Internship  
-**Task:** Task 1 – Data Cleaning & Preprocessing  
-**Dataset:** Titanic Dataset
